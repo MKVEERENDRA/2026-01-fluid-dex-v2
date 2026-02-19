@@ -1,0 +1,42 @@
+rules:
+  - id: dexv2-integer-overflow-balance
+    message: Potential integer overflow in balance calculations
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $BALANCE[$USER] + $AMOUNT
+          - pattern: |
+              $TOTAL_SUPPLY + $AMOUNT
+          - pattern: |
+              $RESERVE + $AMOUNT_IN
+      - pattern-not: |
+          require($BALANCE[$USER] + $AMOUNT <= $MAX_UINT256, ...);
+      - pattern-not: |
+          using SafeMath for uint256;
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: dexv2-integer-underflow-balance
+    message: Potential integer underflow in balance calculations
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $BALANCE[$USER] - $AMOUNT
+          - pattern: |
+              $TOTAL_SUPPLY - $AMOUNT
+          - pattern: |
+              $RESERVE - $AMOUNT_OUT
+      - pattern-not: |
+          require($BALANCE[$USER] >= $AMOUNT, ...);
+      - pattern-not: |
+          using SafeMath for uint256;
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH

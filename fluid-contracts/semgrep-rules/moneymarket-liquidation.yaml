@@ -1,0 +1,36 @@
+rules:
+  - id: moneymarket-liquidation-race-condition
+    message: Potential liquidation race condition - state changes after external calls
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $LIQUIDATE(...) {
+              ...
+              $DEX.swap(...);
+              ...
+              $POSITION_DATA[...] = ...;
+              ...
+              $COLLATERAL_FACTOR[...] = ...;
+          }
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: moneymarket-incorrect-health-factor
+    message: Incorrect health factor calculation in liquidation
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $HEALTH_FACTOR = $COLLATERAL_VALUE / $DEBT_VALUE;
+          - pattern: |
+              $HEALTH_FACTOR = ($COLLATERAL * $PRICE) / ($DEBT * $PRICE);
+      - pattern-not: |
+          $HEALTH_FACTOR = ($COLLATERAL_VALUE * $COLLATERAL_FACTOR) / $DEBT_VALUE;
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH

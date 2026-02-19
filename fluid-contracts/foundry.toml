@@ -1,0 +1,43 @@
+[profile.default]
+# solc = '0.8.29'
+auto_detect_solc = true
+auto_detect_remappings = true
+evm_version = 'cancun'
+src = 'contracts'
+out = 'out'
+libs = ["node_modules", "lib"]
+test = 'test/foundry'
+gas_limit = "18446744073709551615" # u64::MAX
+cache_path = 'forge-cache'
+optimizer = true
+optimizer_runs = 10000000
+fs_permissions = [{ access = "read-write", path = "./" }]
+ignored_warnings_from = ["node_modules", "lib", "test", "contracts/mocks"]
+remappings = [
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+    "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+    "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+    "forge-std/=lib/forge-std/src/",
+    "erc4626-tests/=lib/erc4626-tests/",
+    "solmate/=lib/solmate/",
+    "@uniswap/v3-core/=lib/v3-core/",
+    "v3-periphery/=lib/v3-periphery/"
+]
+
+[fuzz]
+max_test_rejects = 65536
+runs = 256
+seed = "0x00"
+fail_on_revert = true
+
+[invariant]
+fail_on_revert = true
+runs = 1000
+depth = 50
+
+[doc]
+out = "docs/contracts"
+title = "Fluid"
+ignore = ["contracts/mocks/**/*"]
+
+# See more config options https://github.com/foundry-rs/foundry/tree/master/config

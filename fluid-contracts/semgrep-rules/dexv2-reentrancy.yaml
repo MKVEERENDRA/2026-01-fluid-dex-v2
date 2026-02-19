@@ -1,0 +1,53 @@
+rules:
+  - id: dexv2-reentrancy-swap
+    message: Potential reentrancy vulnerability in swap function - external calls before state updates
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              function $SWAP(...) {
+                  ... 
+                  $CALL(...);
+                  ...
+                  $UPDATE(...);
+              }
+          - pattern: |
+              function $SWAP(...) {
+                  ... 
+                  $EXTERNAL.transfer(...);
+                  ...
+                  $BALANCE[$USER] = ...;
+              }
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+      owasp: A01:2021 - Broken Access Control
+
+  - id: dexv2-missing-reentrancy-guard
+    message: Critical function missing reentrancy protection
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              function swapIn(...) external payable {
+                  ...
+              }
+          - pattern: |
+              function swapOut(...) external {
+                  ...
+              }
+          - pattern: |
+              function addOrRemoveTokens(...) external {
+                  ...
+              }
+      - pattern-not: |
+          function $FUNC(...) $MODIFIER nonReentrant $OTHER {
+              ...
+          }
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM

@@ -1,0 +1,82 @@
+rules:
+  - id: moneymarket-oracle-manipulation
+    message: Oracle price manipulation vulnerability
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $PRICE = $ORACLE.getLatestPrice(...);
+          - pattern: |
+              $PRICE = $CHAINLINK_PRICE_FEED.latestRoundData();
+      - not: |
+              require($ORACLE.isPriceValid(...), ...);
+      - not: |
+              require($PRICE > $MIN_PRICE, ...);
+      - not: |
+              require($PRICE < $MAX_PRICE, ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: moneymarket-stale-oracle-price
+    message: Using potentially stale oracle prices
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $FUNC(...) {
+              ...
+              $PRICE = $ORACLE.getPrice(...);
+              ...
+              $CALCULATE_COLLATERAL(...);
+          }
+      - not: |
+              require(block.timestamp - $ORACLE.getLastUpdate(...) < $MAX_DELAY, ...);
+      - not: |
+              require($ORACLE.isFresh(...), ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: moneymarket-oracle-fallback-missing
+    message: Missing oracle fallback mechanism
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function updateOracle(...) external {
+              ...
+              $ORACLE_ADDRESS = $NEW_ORACLE;
+          }
+      - not: |
+              require($NEW_ORACLE != address(0), ...);
+      - not: |
+              require($IS_VALID_ORACLE[$NEW_ORACLE], ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM
+
+  - id: moneymarket-oracle-price-deviation
+    message: No oracle price deviation checks
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $FUNC(...) {
+              ...
+              $PRICE1 = $ORACLE1.getPrice(...);
+              $PRICE2 = $ORACLE2.getPrice(...);
+              ...
+              $USE_PRICE($PRICE1);
+          }
+      - not: |
+              require($PRICE1 * $MAX_DEVIATION >= $PRICE2, ...);
+              require($PRICE1 <= $PRICE2 * $MAX_DEVIATION, ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM

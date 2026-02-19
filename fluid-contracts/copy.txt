@@ -1,0 +1,1294 @@
+No files changed, compilation skipped
+
+Ran 9 tests for test/foundry/dexV2/d3/D3InvariantTest.t.sol:D3InvariantTest
+[PASS] invariant_actorBalanceConsistency() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21207
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3956
+  Bound result 1
+  Bound result 3
+  Bound result 21733
+  Bound result 214
+  Bound result -4000
+  Bound result 1
+  Bound result 3
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 783658990
+  Bound result 2623
+  Bound result -3875
+  Bound result 3855
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9353
+  Bound result 3
+  Bound result 35001
+  Bound result 2
+  Bound result 879684304
+  Bound result 53
+  Bound result -473
+  Bound result 1634
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11060
+  Bound result -1309
+  Bound result 536
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 1269
+  Bound result 17767
+  Bound result -1200
+  Bound result 160
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 18664
+  Bound result 1
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 31
+  Bound result 29
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 1
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 2
+  Bound result 28
+  Bound result 14
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2709
+  Bound result 0
+  Bound result 6842
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2706
+  Bound result 3249
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_callSummary() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21214
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3956
+  Bound result 1
+  Bound result 3
+  Bound result 21733
+  Bound result 214
+  Bound result -4000
+  Bound result 1
+  Bound result 3
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 783658990
+  Bound result 2623
+  Bound result -3875
+  Bound result 3855
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9353
+  Bound result 3
+  Bound result 35001
+  Bound result 2
+  Bound result 879684304
+  Bound result 53
+  Bound result -473
+  Bound result 1634
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11059
+  Bound result -1308
+  Bound result 536
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 1270
+  Bound result 17767
+  Bound result -1200
+  Bound result 162
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 18664
+  Bound result 1
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 31
+  Bound result 29
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 3
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 2
+  Bound result 25
+  Bound result 14
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2709
+  Bound result 4
+  Bound result 6842
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2707
+  Bound result 3201
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_conservationOfValue() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21207
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3957
+  Bound result 3
+  Bound result 0
+  Bound result 236
+  Bound result 6560
+  Bound result 1486
+  Bound result 3373
+  Bound result -202
+  Bound result 3541
+  Bound result 2
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 21139
+  Bound result 2784
+  Bound result -3875
+  Bound result 251
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9811
+  Bound result 3
+  Bound result 35001
+  Bound result 4
+  Bound result 879684304
+  Bound result 53
+  Bound result -1412
+  Bound result 2043
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11809
+  Bound result -221
+  Bound result 1971
+  Bound result 3
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 12710
+  Bound result 18486
+  Bound result -3465
+  Bound result 1510
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 19102
+  Bound result 4
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 12
+  Bound result 159
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 3
+  Bound result 32
+  Bound result 42
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2872
+  Bound result 0
+  Bound result 97096960
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2563
+  Bound result 2283
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_liquidityNonNegative() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21056
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -4000
+  Bound result 150
+  Bound result 1
+  Bound result 0
+  Bound result 236
+  Bound result 8240
+  Bound result 1444
+  Bound result 3373
+  Bound result -711
+  Bound result 3999
+  Bound result 4
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 21770
+  Bound result 2783
+  Bound result -3875
+  Bound result 265
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9919
+  Bound result 3
+  Bound result 35001
+  Bound result 4
+  Bound result 879684304
+  Bound result 53
+  Bound result -1309
+  Bound result 2125
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11833
+  Bound result -140
+  Bound result 1972
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 12729
+  Bound result 18551
+  Bound result -3039
+  Bound result 9
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 19137
+  Bound result 0
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 21
+  Bound result 110
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 1
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 3
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2871
+  Bound result 1
+  Bound result 7185
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -3632
+  Bound result 866
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_noNegativeBalances() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21214
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3955
+  Bound result 1
+  Bound result 3
+  Bound result 21735
+  Bound result 214
+  Bound result -2961
+  Bound result 4000
+  Bound result 2
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 892469111
+  Bound result 2623
+  Bound result -3875
+  Bound result 3857
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9389
+  Bound result 3
+  Bound result 35001
+  Bound result 2
+  Bound result 879684304
+  Bound result 53
+  Bound result -2520
+  Bound result 1757
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11102
+  Bound result -1049
+  Bound result 538
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 1399
+  Bound result 17785
+  Bound result -3709
+  Bound result 1784
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 18674
+  Bound result 2
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 1
+  Bound result 22
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 1
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 0
+  Bound result 753
+  Bound result 100014
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 6798
+  Bound result 2
+  Bound result 6618
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -3157
+  Bound result 2491
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_operationCountMonotonic() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21214
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3956
+  Bound result 1
+  Bound result 3
+  Bound result 21733
+  Bound result 214
+  Bound result -4000
+  Bound result 1
+  Bound result 3
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 783658990
+  Bound result 2623
+  Bound result -3875
+  Bound result 3855
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9353
+  Bound result 3
+  Bound result 35001
+  Bound result 2
+  Bound result 879684304
+  Bound result 53
+  Bound result -473
+  Bound result 1634
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11059
+  Bound result -1308
+  Bound result 536
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 1270
+  Bound result 17767
+  Bound result -1200
+  Bound result 303
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 18664
+  Bound result 1
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 31
+  Bound result 29
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 3
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 2
+  Bound result 25
+  Bound result 14
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2709
+  Bound result 4
+  Bound result 6842
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2707
+  Bound result 3201
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_priceBounds() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21207
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3957
+  Bound result 3
+  Bound result 0
+  Bound result 236
+  Bound result 6560
+  Bound result 1486
+  Bound result 3373
+  Bound result -202
+  Bound result 3541
+  Bound result 2
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 21139
+  Bound result 2784
+  Bound result -3875
+  Bound result 251
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9811
+  Bound result 3
+  Bound result 35001
+  Bound result 4
+  Bound result 879684304
+  Bound result 53
+  Bound result -1412
+  Bound result 2043
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11809
+  Bound result -221
+  Bound result 1971
+  Bound result 3
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 12710
+  Bound result 18486
+  Bound result -3465
+  Bound result 2433
+  Bound result 1
+  Bound result 1
+  Bound result 9
+  Bound result 68
+  Bound result 1
+  Bound result 19382
+  Bound result 0
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 2
+  Bound result 150
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 2
+  Bound result 28
+  Bound result 146
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 3192
+  Bound result 1
+  Bound result 7499
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2974
+  Bound result 2586
+  Bound result 1
+  Bound result 3
+  Bound result 28
+  Bound result 108
+
+[PASS] invariant_solvency() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21056
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -4000
+  Bound result 150
+  Bound result 1
+  Bound result 0
+  Bound result 236
+  Bound result 8240
+  Bound result 1444
+  Bound result 3373
+  Bound result -711
+  Bound result 3999
+  Bound result 4
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 21770
+  Bound result 2783
+  Bound result -3875
+  Bound result 265
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9919
+  Bound result 3
+  Bound result 35001
+  Bound result 4
+  Bound result 879684304
+  Bound result 53
+  Bound result -1309
+  Bound result 2125
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11833
+  Bound result -140
+  Bound result 1972
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 12729
+  Bound result 18551
+  Bound result -3039
+  Bound result 1186
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 19139
+  Bound result 0
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 23
+  Bound result 112
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 4
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 2
+  Bound result 24
+  Bound result 14
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 10307071
+  Bound result 1
+  Bound result 7500
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -1995
+  Bound result 2585
+  Bound result 1
+  Bound result 3
+
+[PASS] invariant_zeroOperationBounds() (runs: 1000, calls: 50000, reverts: 0)
+
+╭--------------------+----------+-------+---------+----------╮
+| Contract           | Selector | Calls | Reverts | Discards |
++============================================================+
+| D3InvariantHandler | deposit  | 16536 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | swapIn   | 16680 | 0       | 0        |
+|--------------------+----------+-------+---------+----------|
+| D3InvariantHandler | withdraw | 16784 | 0       | 0        |
+╰--------------------+----------+-------+---------+----------╯
+
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Bound result 11006999
+  Bound result 0
+  Bound result 16546543
+  Bound result 4
+  Bound result 21214
+  Bound result 0
+  Bound result 1060
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 66492352
+  Bound result 3
+  Bound result 3
+  Bound result 174
+  Bound result 1024
+  Bound result -1
+  Bound result 3956
+  Bound result 1
+  Bound result 3
+  Bound result 21733
+  Bound result 214
+  Bound result -4000
+  Bound result 1
+  Bound result 3
+  Bound result 100000000
+  Bound result 0
+  Bound result 67689114
+  Bound result 0
+  Bound result 5323624
+  Bound result 3
+  Bound result 783658990
+  Bound result 2623
+  Bound result -3875
+  Bound result 3855
+  Bound result 1
+  Bound result 82066306
+  Bound result 3
+  Bound result 3
+  Bound result 647817944
+  Bound result -3645
+  Bound result 4000
+  Bound result 0
+  Bound result 9353
+  Bound result 3
+  Bound result 35001
+  Bound result 2
+  Bound result 879684304
+  Bound result 53
+  Bound result -473
+  Bound result 1634
+  Bound result 2
+  Bound result 403648951
+  Bound result 757930610
+  Bound result 0
+  Bound result 38
+  Bound result 0
+  Bound result 1
+  Bound result 350461967
+  Bound result 428714
+  Bound result -2297
+  Bound result 4
+  Bound result 3
+  Bound result 721534396
+  Bound result 11059
+  Bound result -1308
+  Bound result 536
+  Bound result 0
+  Bound result 73400861
+  Bound result 3
+  Bound result 4
+  Bound result 511630193
+  Bound result 3438335
+  Bound result -1908
+  Bound result 3999
+  Bound result 4
+  Bound result 99999997
+  Bound result 1
+  Bound result 2
+  Bound result 1270
+  Bound result 17767
+  Bound result -1200
+  Bound result 1729
+  Bound result 1
+  Bound result 1
+  Bound result 1
+  Bound result 18664
+  Bound result 1
+  Bound result 595107860
+  Bound result 858316595
+  Bound result -3393
+  Bound result 4000
+  Bound result 2
+  Bound result 4
+  Bound result 31
+  Bound result 29
+  Bound result 168
+  Bound result 2
+  Bound result 4
+  Bound result 3
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 2
+  Bound result 25
+  Bound result 14
+  Bound result 26
+  Bound result 1
+  Bound result 90408880
+  Bound result 0
+  Bound result 2709
+  Bound result 4
+  Bound result 6842
+  Bound result 0
+  Bound result 4
+  Bound result 365430443
+  Bound result 14
+  Bound result -3528
+  Bound result 3176
+  Bound result 3
+  Bound result 1
+  Bound result 1
+  Bound result 185392758
+  Bound result 1000000000
+  Bound result -2707
+  Bound result 3201
+  Bound result 1
+  Bound result 3
+
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 229.26s (1278.12s CPU time)
+
+Ran 1 test suite in 229.29s (229.26s CPU time): 9 tests passed, 0 failed, 0 skipped (9 total tests)

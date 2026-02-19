@@ -1,0 +1,157 @@
+Compiling 1 files with Solc 0.8.29
+Solc 0.8.29 finished in 12.91s
+Compiler run successful with warnings:
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:402:13:
+    |
+402 |             uint256 stepAmountIn_;
+    |             ^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:452:9:
+    |
+452 |         uint256 stepAmountIn_;
+    |         ^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:403:13:
+    |
+403 |             uint256 stepAmountOut_;
+    |             ^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:453:9:
+    |
+453 |         uint256 stepAmountOut_;
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:563:13:
+    |
+563 |             uint256 stepAmountIn_;
+    |             ^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:612:9:
+    |
+612 |         uint256 stepAmountIn_;
+    |         ^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:564:13:
+    |
+564 |             uint256 stepAmountOut_;
+    |             ^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/dexV2/dexTypes/common/d3d4common/helpers.sol:613:9:
+    |
+613 |         uint256 stepAmountOut_;
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:286:29:
+    |
+286 |                             uint256 amount0Withdrawn_;
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:314:22:
+    |
+314 |                     (uint256 amount0Withdrawn_, uint256 amount1Withdrawn_) = abi.decode(returnData_, (uint256, uint256));
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:287:29:
+    |
+287 |                             uint256 amount1Withdrawn_;
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:314:49:
+    |
+314 |                     (uint256 amount0Withdrawn_, uint256 amount1Withdrawn_) = abi.decode(returnData_, (uint256, uint256));
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:435:29:
+    |
+435 |                             uint256 amount0Payedback_;
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:465:22:
+    |
+465 |                     (uint256 amount0Payedback_, uint256 amount1Payedback_) = abi.decode(returnData_, (uint256, uint256));
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (2519): This declaration shadows an existing declaration.
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:436:29:
+    |
+436 |                             uint256 amount1Payedback_;
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+Note: The shadowed declaration is here:
+   --> contracts/protocols/moneyMarket/core/callbackModule/main.sol:465:49:
+    |
+465 |                     (uint256 amount0Payedback_, uint256 amount1Payedback_) = abi.decode(returnData_, (uint256, uint256));
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> contracts/protocols/moneyMarket/core/base/main.sol:56:37:
+   |
+56 |     function startOperationCallback(bytes calldata data_) external returns (bytes memory returnData_) {
+   |                                     ^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> contracts/protocols/moneyMarket/core/base/main.sol:210:9:
+    |
+210 |         uint256 nftId_, 
+    |         ^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> contracts/protocols/moneyMarket/core/base/main.sol:211:9:
+    |
+211 |         uint256 positionIndex_, 
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> contracts/protocols/moneyMarket/core/base/main.sol:212:9:
+    |
+212 |         bytes calldata actionData_
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+   --> contracts/protocols/moneyMarket/core/base/main.sol:235:9:
+    |
+235 |         LiquidateParams memory params_
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+Ran 1 test for test/foundry/moneyMarket/main.sol:MoneyMarketTest
+[FAIL: panic: arithmetic underflow or overflow (0x11)] testD4PositionWithBorrow() (gas: 2875251)
+Logs:
+  Running LiquidityBaseTest with mainnet resolver and modules
+  Token0 (USDC):          0xA4AD4f68d0b91CFD19687c881e50f3A00242828c
+  Token1 (ETH):           0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE
+  Fee:                    100 (0.01%)
+  Tick Spacing:           1
+  Controller:             0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496
+  SqrtPriceX96:           1252707241875239655932068989
+  Current Tick:           -82945
+  Token0 (USDC):          0xA4AD4f68d0b91CFD19687c881e50f3A00242828c
+  Token1 (ETH):           0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE
+  Fee:                    100 (0.01%)
+  Tick Spacing:           1
+  Controller:             0x0000000000000000000000000000000000000000
+  SqrtPriceX96:           1252707241875239655932068989
+  Current Tick:           -82945
+  Supplied USDC - NFT ID: 3
+  D3 Deposited - Position Index: 2
+  D3 Deposit More completed
+  D4 Borrowed - Position Index: 3
+  D4 Payback completed
+
+Suite result: FAILED. 0 passed; 1 failed; 0 skipped; finished in 30.48ms (6.22ms CPU time)
+
+Ran 1 test suite in 530.27ms (30.48ms CPU time): 0 tests passed, 1 failed, 0 skipped (1 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/foundry/moneyMarket/main.sol:MoneyMarketTest
+[FAIL: panic: arithmetic underflow or overflow (0x11)] testD4PositionWithBorrow() (gas: 2875251)
+
+Encountered a total of 1 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test

@@ -1,0 +1,88 @@
+rules:
+  - id: moneymarket-position-reentrancy
+    message: Position management function vulnerable to reentrancy
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              function operate(...) external {
+                  ...
+                  $TOKEN.transfer(...);
+                  ...
+                  $POSITION_DATA[...] = ...;
+              }
+          - pattern: |
+              function $OPERATE(...) external {
+                  ...
+                  $CALLBACK(msg.sender, ...);
+                  ...
+                  $UPDATE_POSITION(...);
+              }
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: moneymarket-unchecked-position-caps
+    message: Position cap checks missing or bypassed
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $OPERATE(...) {
+              ...
+              $POSITION_AMOUNT = $CALCULATE(...);
+              ...
+              $POSITION_DATA[...] += $POSITION_AMOUNT;
+          }
+      - not: |
+              require($POSITION_DATA[...] + $POSITION_AMOUNT <= $POSITION_CAP, ...);
+      - not: |
+              require($POSITION_CAP_CONFIGS[...] >= $NEW_AMOUNT, ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: moneymarket-eme-mode-bypass
+    message: E-mode configuration bypass in position operations
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function operate(...) {
+              ...
+              if ($IS_EMODE) {
+                  ...
+              }
+              ...
+              $OPERATE_REGULAR(...);
+          }
+      - not: |
+              require($EMODE_MAP[...], ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM
+
+  - id: moneymarket-isolated-token-bypass
+    message: Isolated token restrictions bypassed
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function operate(...) {
+              ...
+              if ($IS_ISOLATED) {
+                  ...
+              }
+              ...
+              $ALLOW_ANY_DEBT(...);
+          }
+      - not: |
+              require($ISOLATED_TOKEN_TO_WHITELISTED_DEBT_TOKENS[...], ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH

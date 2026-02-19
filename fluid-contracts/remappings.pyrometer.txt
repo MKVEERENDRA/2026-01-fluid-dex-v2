@@ -1,0 +1,9 @@
+@openzeppelin/contracts/=../../../../../../lib/openzeppelin-contracts/contracts/
+@openzeppelin/contracts-upgradeable/=../../../../../../lib/openzeppelin-contracts-upgradeable/contracts/
+openzeppelin-contracts/=../../../../../../lib/openzeppelin-contracts/contracts/
+forge-std/=../../../../../../lib/forge-std/src/
+solmate/=../../../../../../lib/solmate/
+v3-core/=../../../../../../lib/v3-core/contracts/
+v3-periphery/=../../../../../../lib/v3-periphery/
+sstore2/=../../../../../../lib/sstore2/contracts/
+halmos-cheatcodes/=../../../../../../lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/

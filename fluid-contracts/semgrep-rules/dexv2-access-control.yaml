@@ -1,0 +1,41 @@
+rules:
+  - id: dexv2-missing-auth-check
+    message: Admin function missing authentication check
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              function operateAdmin(...) external {
+                  ...
+              }
+          - pattern: |
+              function updateAuth(...) external {
+                  ...
+              }
+          - pattern: |
+              function updateDexTypeToAdminImplementation(...) external {
+                  ...
+              }
+      - pattern-not: |
+          require($IS_AUTH[...], ...);
+      - pattern-not: |
+          onlyOwner(...)
+      - pattern-not: |
+          onlyAdmin(...)
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: dexv2-weak-access-control
+    message: Weak access control - using tx.origin for authentication
+    severity: ERROR
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          require(tx.origin == ..., ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH

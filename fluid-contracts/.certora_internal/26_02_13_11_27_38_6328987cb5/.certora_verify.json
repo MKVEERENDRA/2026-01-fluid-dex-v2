@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "FluidDexV2",
+    "specfile": "/home/web3/projects/2026-01-fluid-dex-v2-MKVEERENDRA/fluid-contracts/certora/specs/dexV2Base.spec",
+    "specfileOrigRelpath": "certora/specs/dexV2Base.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

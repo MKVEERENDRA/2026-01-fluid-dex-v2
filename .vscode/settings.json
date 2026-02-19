@@ -1,0 +1,8 @@
+{
+    "wake.compiler.solc.remappings": [],
+    "slither.solcPath": "",
+    "slither.hiddenDetectors": [
+        "arbitrary-send-erc20"
+    ],
+    "git.ignoreLimitWarning": true
+}

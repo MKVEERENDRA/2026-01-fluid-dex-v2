@@ -1,0 +1,47 @@
+rules:
+  - id: defi-unchecked-external-call
+    message: Unchecked external call return value
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $TARGET.$CALL(...);
+          - pattern: |
+              $TARGET.call(...);
+          - pattern: |
+              $TOKEN.transfer(...);
+          - pattern: |
+              $TOKEN.transferFrom(...);
+      - pattern-not: |
+          (bool success,) = $TARGET.$CALL(...);
+          require(success, ...);
+      - pattern-not: |
+          $TARGET.$CALL(...).call(...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: defi-missing-event-emission
+    message: Critical state change without event emission
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              function $FUNC(...) external {
+                  ...
+                  $BALANCE[...] = ...;
+              }
+          - pattern: |
+              function $FUNC(...) external {
+                  ...
+                  $AUTH[...] = ...;
+              }
+      - pattern-not: |
+                  emit $EVENT(...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM

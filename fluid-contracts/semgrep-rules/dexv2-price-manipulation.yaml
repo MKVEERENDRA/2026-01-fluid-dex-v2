@@ -1,0 +1,61 @@
+rules:
+  - id: dexv2-price-oracle-manipulation
+    message: Potential price oracle manipulation - using spot price directly without TWAP
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern-either:
+          - pattern: |
+              $PRICE = $TOKEN0.balanceOf($ADDRESS) / $TOKEN1.balanceOf($ADDRESS);
+          - pattern: |
+              $PRICE = $UNISWAP_V2_PAIR.getAmountsOut(...)[0];
+          - pattern: |
+              $PRICE = $CURVE_POOL.get_dy(...);
+      - not: |
+          $PRICE = $TWAP_ORACLE.consult(...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
+
+  - id: dexv2-missing-price-validation
+    message: Missing price validation in swap calculations
+    severity: WARNING
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $SWAP(...) {
+              ...
+              $AMOUNT_OUT = $CALCULATE(...);
+              ...
+              $TRANSFER($AMOUNT_OUT);
+          }
+      - not: |
+          require($AMOUNT_OUT > $MIN_AMOUNT, ...);
+      - not: |
+          require($AMOUNT_OUT < $MAX_AMOUNT, ...);
+    metadata:
+      category: security
+      technology: solidity
+      confidence: MEDIUM
+
+  - id: dexv2-flashloan-price-impact
+    message: Potential flashloan price manipulation - no delay between oracle reads
+    severity: HIGH
+    languages: [solidity]
+    patterns:
+      - pattern: |
+          function $LIQUIDATE(...) {
+              ...
+              $PRICE1 = $ORACLE.getPrice(...);
+              ...
+              $SWAP(...);
+              ...
+              $PRICE2 = $ORACLE.getPrice(...);
+              ...
+              require($PRICE1 == $PRICE2, ...);
+          }
+    metadata:
+      category: security
+      technology: solidity
+      confidence: HIGH
